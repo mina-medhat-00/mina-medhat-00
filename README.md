@@ -10,7 +10,7 @@
 
 ## About Me
 
-I'm a full-stack developer who builds scalable web applications end to end. I work on modular, well-tested back-ends and fast, SEO-friendly front-ends.
+I'm a full-stack developer who builds scalable web applications end to end. I work on modular, well-tested backends and responsive, SEO-friendly frontend interfaces.
 
 - I design RESTful APIs with clean architecture, validation, and authentication
 - I model and optimize PostgreSQL and MongoDB databases for performance
